@@ -1,0 +1,4 @@
+parameter_variation,parameter_percentage,parameter_value,first_torsional_freq_hz
+low_minus50,-50,1500.0,0.8932549026920648
+nominal,0,3000.0,1.2632531980433772
+high_plus50,50,4500.0,1.5471628755726496

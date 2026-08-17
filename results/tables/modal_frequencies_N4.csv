@@ -1,0 +1,5 @@
+mode_index,frequency_hz,frequency_rad_s,eigenvalue_rad2_s2,mode_type,N,description
+0,2.371593461809983e-09,1.4901161193847656e-08,2.220446049250313e-16,rigid_body,4,"Uniform N=4: I interpolated 1000.0→50.0, k/N=1000.0, c/N=33.3"
+1,0.19714850351123633,1.2387205805942432,1.534428676787739,torsional,4,"Uniform N=4: I interpolated 1000.0→50.0, k/N=1000.0, c/N=33.3"
+2,0.34594229570834606,2.1736195495266557,4.724621946084462,torsional,4,"Uniform N=4: I interpolated 1000.0→50.0, k/N=1000.0, c/N=33.3"
+3,0.7653073314640174,4.808567780531532,23.122324099965944,torsional,4,"Uniform N=4: I interpolated 1000.0→50.0, k/N=1000.0, c/N=33.3"
